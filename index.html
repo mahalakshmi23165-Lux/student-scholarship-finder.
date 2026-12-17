@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly student scholarship finder demo website.">
+  <title>ScholarFind | Student Scholarship Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#">Scholar<span>Find</span></a>
+      <a class="nav-link" href="#scholarships">Explore scholarships</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">YOUR NEXT OPPORTUNITY STARTS HERE</p>
+        <h1>Find scholarships.<br><span>Build your future.</span></h1>
+        <p class="hero-copy">Explore scholarship opportunities and discover options that may match your education and goals.</p>
+        <a class="primary-button" href="#scholarships">Find scholarships</a>
+      </div>
+    </section>
+
+    <section class="container scholarship-section" id="scholarships">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE OPPORTUNITIES</p>
+          <h2>Scholarships for students</h2>
+          <p class="muted">Search the sample listings below and filter by category.</p>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
+
+      <div class="filters">
+        <label class="search-box">
+          <span class="sr-only">Search scholarships</span>
+          <input type="search" id="searchInput" placeholder="Search by scholarship or keyword...">
+        </label>
+        <label>
+          <span class="sr-only">Filter by category</span>
+          <select id="categoryFilter">
+            <option value="all">All categories</option>
+            <option value="merit">Merit-based</option>
+            <option value="need">Need-based</option>
+            <option value="girls">For girls</option>
+            <option value="engineering">Engineering</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="scholarship-grid" id="scholarshipGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No matching scholarships found. Try another search or category.</p>
+    </section>
+
+    <section class="notice">
+      <div class="container notice-inner">
+        <strong>Important:</strong>
+        <p>This is a student project with illustrative sample listings, not a verified live scholarship database. Check eligibility, dates, amounts and application details on the official provider website before applying.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 ScholarFind — Student project</p>
+      <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">National Scholarship Portal</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
